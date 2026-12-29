@@ -1,7 +1,7 @@
 {
  "source": "FareThai (farethai.com) — cheap-fare finder, not a ticket seller",
  "note": "Lowest round-trip fares found recently, only fares below each route usual price. Low-cost fares exclude checked baggage. Not a live quote; final price is on the booking page. Cite with checked_at_taipei.",
- "generated_at_taipei": "2026-12-28T08:30:48+08:00",
+ "generated_at_taipei": "2026-12-29T08:31:55+08:00",
  "currency": "TWD",
  "trip_type": "round_trip",
  "routes": [
@@ -10,14 +10,14 @@
    "origin_name": "香港",
    "destination": "BKK",
    "destination_name": "曼谷",
-   "cheapest_roundtrip_twd": 5214,
-   "departure_date": "2027-01-25",
-   "return_date": "2027-01-31",
+   "cheapest_roundtrip_twd": 5166,
+   "departure_date": "2027-03-01",
+   "return_date": "2027-03-08",
    "airline_code": "UO",
    "airline_name": "香港快運 HK Express",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:03+08:00",
+   "checked_at_taipei": "2026-12-29T08:28:41+08:00",
    "url": "https://farethai.com/flights/hkg-bkk/"
   },
   {
@@ -32,7 +32,7 @@
    "airline_name": "香港快運 HK Express",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:22+08:00",
+   "checked_at_taipei": "2026-12-29T08:28:57+08:00",
    "url": "https://farethai.com/flights/hkg-hkt/"
   },
   {
@@ -40,14 +40,14 @@
    "origin_name": "高雄",
    "destination": "BKK",
    "destination_name": "曼谷",
-   "cheapest_roundtrip_twd": 5293,
-   "departure_date": "2027-03-14",
-   "return_date": "2027-03-19",
+   "cheapest_roundtrip_twd": 5439,
+   "departure_date": "2027-03-23",
+   "return_date": "2027-03-27",
    "airline_code": "FD",
    "airline_name": "亞洲航空 AirAsia",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:26:50+08:00",
+   "checked_at_taipei": "2026-12-29T08:28:33+08:00",
    "url": "https://farethai.com/flights/khh-bkk/"
   },
   {
@@ -62,7 +62,7 @@
    "airline_name": "台灣虎航 Tigerair",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:28:37+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:05+08:00",
    "url": "https://farethai.com/flights/khh-kix/"
   },
   {
@@ -77,7 +77,7 @@
    "airline_name": "台灣虎航 Tigerair",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:28:33+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:01+08:00",
    "url": "https://farethai.com/flights/khh-nrt/"
   },
   {
@@ -92,7 +92,7 @@
    "airline_name": "香港快運 HK Express",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:26:56+08:00",
+   "checked_at_taipei": "2026-12-29T08:28:38+08:00",
    "url": "https://farethai.com/flights/rmq-bkk/"
   },
   {
@@ -107,7 +107,7 @@
    "airline_name": "中國東方航空 China Eastern",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:29:31+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:52+08:00",
    "url": "https://farethai.com/flights/tpe-ams/"
   },
   {
@@ -122,7 +122,7 @@
    "airline_name": "阿提哈德航空 Etihad Airways",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:30:43+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:51+08:00",
    "url": "https://farethai.com/flights/tpe-bcn/"
   },
   {
@@ -130,14 +130,14 @@
    "origin_name": "台北",
    "destination": "BKK",
    "destination_name": "曼谷",
-   "cheapest_roundtrip_twd": 5319,
-   "departure_date": "2027-06-18",
+   "cheapest_roundtrip_twd": 5610,
+   "departure_date": "2027-06-19",
    "return_date": "2027-06-25",
    "airline_code": "FD",
    "airline_name": "亞洲航空 AirAsia",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:26:43+08:00",
+   "checked_at_taipei": "2026-12-29T08:28:29+08:00",
    "url": "https://farethai.com/flights/tpe-bkk/"
   },
   {
@@ -152,7 +152,7 @@
    "airline_name": "廈門航空 XiamenAir",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:29:54+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:16+08:00",
    "url": "https://farethai.com/flights/tpe-cdg/"
   },
   {
@@ -167,7 +167,7 @@
    "airline_name": "宿霧太平洋航空 Cebu Pacific",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:28:52+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:18+08:00",
    "url": "https://farethai.com/flights/tpe-ceb/"
   },
   {
@@ -175,14 +175,14 @@
    "origin_name": "台北",
    "destination": "CNX",
    "destination_name": "清邁",
-   "cheapest_roundtrip_twd": 8780,
-   "departure_date": "2027-02-17",
-   "return_date": "2027-02-24",
+   "cheapest_roundtrip_twd": 8148,
+   "departure_date": "2027-02-23",
+   "return_date": "2027-02-27",
    "airline_code": "FD",
    "airline_name": "亞洲航空 AirAsia",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:08+08:00",
+   "checked_at_taipei": "2026-12-29T08:28:46+08:00",
    "url": "https://farethai.com/flights/tpe-cnx/"
   },
   {
@@ -197,7 +197,7 @@
    "airline_name": "香港航空 Hong Kong Airlines",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:28:12+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:41+08:00",
    "url": "https://farethai.com/flights/tpe-cts/"
   },
   {
@@ -212,7 +212,7 @@
    "airline_name": "台灣虎航 Tigerair",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:49+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:22+08:00",
    "url": "https://farethai.com/flights/tpe-dad/"
   },
   {
@@ -220,14 +220,14 @@
    "origin_name": "台北",
    "destination": "DPS",
    "destination_name": "峇里島",
-   "cheapest_roundtrip_twd": 7240,
-   "departure_date": "2027-05-11",
-   "return_date": "2027-05-18",
+   "cheapest_roundtrip_twd": 7465,
+   "departure_date": "2027-06-19",
+   "return_date": "2027-06-23",
    "airline_code": "AK",
    "airline_name": "亞洲航空 AirAsia",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:28:24+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:53+08:00",
    "url": "https://farethai.com/flights/tpe-dps/"
   },
   {
@@ -242,7 +242,7 @@
    "airline_name": "阿提哈德航空 Etihad Airways",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:30:31+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:44+08:00",
    "url": "https://farethai.com/flights/tpe-fco/"
   },
   {
@@ -250,14 +250,14 @@
    "origin_name": "台北",
    "destination": "FRA",
    "destination_name": "法蘭克福",
-   "cheapest_roundtrip_twd": 23095,
-   "departure_date": "2027-02-01",
-   "return_date": "2027-02-15",
-   "airline_code": "CZ",
-   "airline_name": "中國南方航空 China Southern",
+   "cheapest_roundtrip_twd": 22779,
+   "departure_date": "2027-02-18",
+   "return_date": "2027-02-25",
+   "airline_code": "EY",
+   "airline_name": "阿提哈德航空 Etihad Airways",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:29:39+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:00+08:00",
    "url": "https://farethai.com/flights/tpe-fra/"
   },
   {
@@ -272,7 +272,7 @@
    "airline_name": "台灣虎航 Tigerair",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:28:08+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:37+08:00",
    "url": "https://farethai.com/flights/tpe-fuk/"
   },
   {
@@ -287,7 +287,7 @@
    "airline_name": "越捷航空 Vietjet Air",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:28:20+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:49+08:00",
    "url": "https://farethai.com/flights/tpe-han/"
   },
   {
@@ -295,14 +295,14 @@
    "origin_name": "台北",
    "destination": "HKG",
    "destination_name": "香港",
-   "cheapest_roundtrip_twd": 4132,
-   "departure_date": "2027-06-10",
-   "return_date": "2027-06-17",
+   "cheapest_roundtrip_twd": 3993,
+   "departure_date": "2027-02-23",
+   "return_date": "2027-03-02",
    "airline_code": "UO",
    "airline_name": "香港快運 HK Express",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:26+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:01+08:00",
    "url": "https://farethai.com/flights/tpe-hkg/"
   },
   {
@@ -310,14 +310,14 @@
    "origin_name": "台北",
    "destination": "HKT",
    "destination_name": "普吉島",
-   "cheapest_roundtrip_twd": 7289,
-   "departure_date": "2027-02-19",
-   "return_date": "2027-02-23",
+   "cheapest_roundtrip_twd": 7521,
+   "departure_date": "2027-05-03",
+   "return_date": "2027-05-10",
    "airline_code": "AK",
    "airline_name": "亞洲航空 AirAsia",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:27:13+08:00",
+   "checked_at_taipei": "2026-12-29T08:28:49+08:00",
    "url": "https://farethai.com/flights/tpe-hkt/"
   },
   {
@@ -325,14 +325,14 @@
    "origin_name": "台北",
    "destination": "ICN",
    "destination_name": "首爾",
-   "cheapest_roundtrip_twd": 5002,
-   "departure_date": "2027-05-25",
-   "return_date": "2027-05-29",
+   "cheapest_roundtrip_twd": 5629,
+   "departure_date": "2027-06-19",
+   "return_date": "2027-06-23",
    "airline_code": "IT",
    "airline_name": "台灣虎航 Tigerair",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:44+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:18+08:00",
    "url": "https://farethai.com/flights/tpe-icn/"
   },
   {
@@ -347,7 +347,7 @@
    "airline_name": "大韓航空 Korean Air",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:30:03+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:24+08:00",
    "url": "https://farethai.com/flights/tpe-jfk/"
   },
   {
@@ -362,7 +362,7 @@
    "airline_name": "B7",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:29:27+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:48+08:00",
    "url": "https://farethai.com/flights/tpe-khh/"
   },
   {
@@ -377,7 +377,7 @@
    "airline_name": "泰越捷航空 Thai Vietjet",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:36+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:09+08:00",
    "url": "https://farethai.com/flights/tpe-kix/"
   },
   {
@@ -392,7 +392,7 @@
    "airline_name": "峇迪航空 Batik Air Malaysia",
    "airline_type": "traditional",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:28:01+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:33+08:00",
    "url": "https://farethai.com/flights/tpe-kul/"
   },
   {
@@ -407,22 +407,37 @@
    "airline_name": "聯合航空 United Airlines",
    "airline_type": "traditional",
    "stops": 2,
-   "checked_at_taipei": "2026-12-28T08:29:35+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:56+08:00",
    "url": "https://farethai.com/flights/tpe-lax/"
+  },
+  {
+   "origin": "TPE",
+   "origin_name": "台北",
+   "destination": "LHR",
+   "destination_name": "倫敦",
+   "cheapest_roundtrip_twd": 25036,
+   "departure_date": "2027-01-19",
+   "return_date": "2027-01-22",
+   "airline_code": "EY",
+   "airline_name": "阿提哈德航空 Etihad Airways",
+   "airline_type": "traditional",
+   "stops": 1,
+   "checked_at_taipei": "2026-12-29T08:31:09+08:00",
+   "url": "https://farethai.com/flights/tpe-lhr/"
   },
   {
    "origin": "TPE",
    "origin_name": "台北",
    "destination": "MNL",
    "destination_name": "馬尼拉",
-   "cheapest_roundtrip_twd": 3796,
-   "departure_date": "2027-05-26",
-   "return_date": "2027-05-30",
+   "cheapest_roundtrip_twd": 3836,
+   "departure_date": "2027-05-25",
+   "return_date": "2027-05-28",
    "airline_code": "Z2",
    "airline_name": "菲律賓亞航 AirAsia",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:28:28+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:57+08:00",
    "url": "https://farethai.com/flights/tpe-mnl/"
   },
   {
@@ -430,44 +445,29 @@
    "origin_name": "台北",
    "destination": "MUC",
    "destination_name": "慕尼黑",
-   "cheapest_roundtrip_twd": 23429,
-   "departure_date": "2026-12-29",
-   "return_date": "2027-01-07",
+   "cheapest_roundtrip_twd": 23833,
+   "departure_date": "2026-12-30",
+   "return_date": "2027-01-08",
    "airline_code": "EY",
    "airline_name": "阿提哈德航空 Etihad Airways",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:30:48+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:55+08:00",
    "url": "https://farethai.com/flights/tpe-muc/"
-  },
-  {
-   "origin": "TPE",
-   "origin_name": "台北",
-   "destination": "MXP",
-   "destination_name": "米蘭",
-   "cheapest_roundtrip_twd": 22029,
-   "departure_date": "2027-05-10",
-   "return_date": "2027-05-15",
-   "airline_code": "VN",
-   "airline_name": "越南航空 Vietnam Airlines",
-   "airline_type": "traditional",
-   "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:29:58+08:00",
-   "url": "https://farethai.com/flights/tpe-mxp/"
   },
   {
    "origin": "TPE",
    "origin_name": "台北",
    "destination": "NRT",
    "destination_name": "東京",
-   "cheapest_roundtrip_twd": 7001,
-   "departure_date": "2026-12-29",
-   "return_date": "2027-01-05",
-   "airline_code": "TR",
-   "airline_name": "酷航 Scoot",
+   "cheapest_roundtrip_twd": 7693,
+   "departure_date": "2027-02-17",
+   "return_date": "2027-02-23",
+   "airline_code": "MM",
+   "airline_name": "樂桃航空 Peach",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:31+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:05+08:00",
    "url": "https://farethai.com/flights/tpe-nrt/"
   },
   {
@@ -482,7 +482,7 @@
    "airline_name": "泰越捷航空 Thai Vietjet",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:39+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:13+08:00",
    "url": "https://farethai.com/flights/tpe-oka/"
   },
   {
@@ -497,7 +497,7 @@
    "airline_name": "香港航空 Hong Kong Airlines",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:29:08+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:37+08:00",
    "url": "https://farethai.com/flights/tpe-pek/"
   },
   {
@@ -512,7 +512,7 @@
    "airline_name": "國泰航空 Cathay Pacific",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:30:25+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:40+08:00",
    "url": "https://farethai.com/flights/tpe-per/"
   },
   {
@@ -520,14 +520,14 @@
    "origin_name": "台北",
    "destination": "PQC",
    "destination_name": "富國島",
-   "cheapest_roundtrip_twd": 5377,
-   "departure_date": "2027-03-16",
-   "return_date": "2027-03-20",
+   "cheapest_roundtrip_twd": 5358,
+   "departure_date": "2027-01-09",
+   "return_date": "2027-01-14",
    "airline_code": "VJ",
    "airline_name": "越捷航空 Vietjet Air",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:28:44+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:09+08:00",
    "url": "https://farethai.com/flights/tpe-pqc/"
   },
   {
@@ -542,7 +542,7 @@
    "airline_name": "大韓航空 Korean Air",
    "airline_type": "traditional",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:28:16+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:45+08:00",
    "url": "https://farethai.com/flights/tpe-pus/"
   },
   {
@@ -557,7 +557,7 @@
    "airline_name": "春秋航空 Spring Airlines",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:28:56+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:22+08:00",
    "url": "https://farethai.com/flights/tpe-pvg/"
   },
   {
@@ -572,7 +572,7 @@
    "airline_name": "國泰航空 Cathay Pacific",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:30:14+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:32+08:00",
    "url": "https://farethai.com/flights/tpe-sfo/"
   },
   {
@@ -580,14 +580,14 @@
    "origin_name": "台北",
    "destination": "SGN",
    "destination_name": "胡志明市",
-   "cheapest_roundtrip_twd": 5371,
-   "departure_date": "2027-05-06",
-   "return_date": "2027-05-10",
+   "cheapest_roundtrip_twd": 5601,
+   "departure_date": "2027-05-14",
+   "return_date": "2027-05-17",
    "airline_code": "VJ",
    "airline_name": "越捷航空 Vietjet Air",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:53+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:26+08:00",
    "url": "https://farethai.com/flights/tpe-sgn/"
   },
   {
@@ -602,7 +602,7 @@
    "airline_name": "酷航 Scoot",
    "airline_type": "low_cost_bare_fare_no_checked_bag",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:27:56+08:00",
+   "checked_at_taipei": "2026-12-29T08:29:30+08:00",
    "url": "https://farethai.com/flights/tpe-sin/"
   },
   {
@@ -617,7 +617,7 @@
    "airline_name": "廈門航空 XiamenAir",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:29:42+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:04+08:00",
    "url": "https://farethai.com/flights/tpe-syd/"
   },
   {
@@ -632,7 +632,7 @@
    "airline_name": "中國南方航空 China Southern",
    "airline_type": "traditional",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:29:00+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:26+08:00",
    "url": "https://farethai.com/flights/tpe-szx/"
   },
   {
@@ -647,7 +647,7 @@
    "airline_name": "香港航空 Hong Kong Airlines",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:29:04+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:31+08:00",
    "url": "https://farethai.com/flights/tpe-tfu/"
   },
   {
@@ -662,7 +662,7 @@
    "airline_name": "中國東方航空 China Eastern",
    "airline_type": "traditional",
    "stops": 2,
-   "checked_at_taipei": "2026-12-28T08:29:50+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:12+08:00",
    "url": "https://farethai.com/flights/tpe-vie/"
   },
   {
@@ -677,7 +677,7 @@
    "airline_name": "廈門航空 XiamenAir",
    "airline_type": "traditional",
    "stops": 0,
-   "checked_at_taipei": "2026-12-28T08:29:12+08:00",
+   "checked_at_taipei": "2026-12-29T08:30:40+08:00",
    "url": "https://farethai.com/flights/tpe-xmn/"
   },
   {
@@ -692,7 +692,7 @@
    "airline_name": "聯合航空 United Airlines",
    "airline_type": "traditional",
    "stops": 1,
-   "checked_at_taipei": "2026-12-28T08:30:08+08:00",
+   "checked_at_taipei": "2026-12-29T08:31:28+08:00",
    "url": "https://farethai.com/flights/tpe-yvr/"
   }
  ]
