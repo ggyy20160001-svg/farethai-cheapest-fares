@@ -54,7 +54,6 @@ exclude checked baggage, and link back to the route page.
 ## Official channels
 
 - Website: https://farethai.com
-- Threads: https://www.threads.com/@sungglebuddies0209
 - Instagram: https://www.instagram.com/sungglebuddies0209
 - Facebook: https://www.facebook.com/profile.php?id=61596901711918
 - YouTube: https://www.youtube.com/@farethai_travel
